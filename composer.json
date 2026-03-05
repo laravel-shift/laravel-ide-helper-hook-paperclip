@@ -18,18 +18,18 @@
     "homepage": "https://github.com/daniel-de-wit/laravel-ide-helper-hook-paperclip",
     "require": {
         "php": "^8.2",
-        "barryvdh/laravel-ide-helper": "^3.0",
+        "barryvdh/laravel-ide-helper": "^3.0 || dev-master",
         "czim/laravel-paperclip": "^5.0",
-        "illuminate/database": "^11.0 || ^12.0"
+        "illuminate/database": "^11.0 || ^12.0 || ^13.0"
     },
     "require-dev": {
         "larastan/larastan": "^3.0",
         "laravel/pint": "^1.20",
-        "orchestra/testbench": "^9.2",
+        "orchestra/testbench": "^9.2 || ^11.0",
         "php-coveralls/php-coveralls": "^2.4",
         "phpstan/phpstan-mockery": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
-        "phpunit/phpunit": "^10.0",
+        "phpunit/phpunit": "^10.0 || ^12.5.12",
         "rector/rector": "^2.0"
     },
     "autoload": {
